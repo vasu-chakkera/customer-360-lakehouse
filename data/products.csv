@@ -1,0 +1,5 @@
+product_id,product_name,category,unit_price,currency
+101,FPGA Prime,AWS Cloud,1200,USD
+102,Lakehouse Suite,Analytics,800,USD
+103,Edge Accelerator,Edge,600,USD
+104,Data Fabric Pro,Analytics,1500,USD

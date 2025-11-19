@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,country,city,segment,created_date
+1,Rama,Sharma,rama.sharma@example.com,USA,San Jose,Enterprise,2023-01-10
+2,Sita,Iyer,sita.iyer@example.com,USA,Fremont,SMB,2023-02-14
+3,Hanuman,Rao,hanuman.rao@example.com,India,Bangalore,Enterprise,2023-03-01
+4,Lakshman,Patel,lakshman.patel@example.com,India,Hyderabad,Mid-Market,2023-03-05
+5,Bharat,Naidu,bharat.naidu@example.com,UK,London,SMB,2023-04-01
